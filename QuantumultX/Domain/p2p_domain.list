@@ -135,7 +135,6 @@ HOST, opentor.org, BT/P2P
 HOST, opentracker.acgnx.com, BT/P2P
 HOST, opentracker.acgnx.se, BT/P2P
 HOST, opentracker.io, BT/P2P
-HOST, opentrackr.org, BT/P2P
 HOST, oscar.reyesleon.xyz, BT/P2P
 HOST, p2p.0g.cx, BT/P2P
 HOST, p2p.publictracker.xyz, BT/P2P
@@ -308,7 +307,6 @@ HOST, tracker.netmap.top, BT/P2P
 HOST, tracker.nighthawk.pw, BT/P2P
 HOST, tracker.open-internet.nl, BT/P2P
 HOST, tracker.openbittorrent.com, BT/P2P
-HOST, tracker.opentrackr.org, BT/P2P
 HOST, tracker.picotorrent.one, BT/P2P
 HOST, tracker.pirateparty.gr, BT/P2P
 HOST, tracker.plx.im, BT/P2P
@@ -401,7 +399,7 @@ HOST, yolo.liberbear.com, BT/P2P
 HOST, z.paranoid.agency, BT/P2P
 HOST, zupix.online, BT/P2P
 HOST-SUFFIX, peckservers.com, BT/P2P
-HOST-SUFFIX, shnflac.net, BT/P2P
+HOST-SUFFIX, searchtor.to, BT/P2P
 HOST-SUFFIX, bitseduce.com, BT/P2P
 HOST-SUFFIX, biztorrents.com, BT/P2P
 HOST-SUFFIX, blackcats-games.net, BT/P2P
@@ -410,15 +408,17 @@ HOST-SUFFIX, freerainbowtables.com, BT/P2P
 HOST-SUFFIX, genesis-sp.org, BT/P2P
 HOST-SUFFIX, learnbits.me, BT/P2P
 HOST-SUFFIX, legittorrents.info, BT/P2P
-HOST-SUFFIX, megatorrents.kg, BT/P2P
+HOST-SUFFIX, shnflac.net, BT/P2P
 HOST-SUFFIX, mvgroup.org, BT/P2P
 HOST-SUFFIX, nnm-club.cc, BT/P2P
 HOST-SUFFIX, nnm-club.info, BT/P2P
+HOST-SUFFIX, opentracker.xyz, BT/P2P
+HOST-SUFFIX, opentrackr.org, BT/P2P
 HOST-SUFFIX, bit-hdtv.com, BT/P2P
 HOST-SUFFIX, all4nothin.net, BT/P2P
-HOST-SUFFIX, thegeeks.bz, BT/P2P
+HOST-SUFFIX, megatorrents.kg, BT/P2P
 HOST-SUFFIX, siambt.com, BT/P2P
-HOST-SUFFIX, searchtor.to, BT/P2P
+HOST-SUFFIX, thegeeks.bz, BT/P2P
 HOST-SUFFIX, theoccult.bz, BT/P2P
 HOST-SUFFIX, theplace.bz, BT/P2P
 HOST-SUFFIX, thetradersden.org, BT/P2P
@@ -430,4 +430,5 @@ HOST-SUFFIX, tvnihon.com, BT/P2P
 HOST-SUFFIX, worldboxingvideoarchive.com, BT/P2P
 HOST-SUFFIX, xwt-classics.net, BT/P2P
 HOST-SUFFIX, yuwabits.net, BT/P2P
+HOST-SUFFIX, zer0day.ch, BT/P2P
 HOST-SUFFIX, torrent.eu.org, BT/P2P

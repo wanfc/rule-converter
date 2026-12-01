@@ -1,88 +1,88 @@
 proxies:
 - name: 电报频道:t.me/GieGie777
   type: ss
-  server: 147.139.144.120
+  server: 47.250.141.27
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 加拿大1
+- name: 日本1
   type: ss
-  server: 47.254.74.103
+  server: 13.125.41.121
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 韩国2
+- name: 日本2
   type: ss
-  server: 8.215.78.38
+  server: 13.124.183.182
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 香港3
+- name: 新加坡3
   type: ss
-  server: 8.215.79.165
+  server: 47.250.219.141
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 新加坡4
+- name: 韩国4
   type: ss
-  server: 149.129.255.218
+  server: 3.36.122.11
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 美国5
   type: ss
-  server: 47.89.230.221
+  server: 47.77.203.69
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 美国6
   type: ss
-  server: 47.85.52.78
+  server: 47.251.126.39
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 台湾7
   type: ss
-  server: 8.215.72.25
+  server: 47.250.209.214
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 日本8
+- name: 美国8
   type: ss
-  server: 8.215.77.203
+  server: 47.251.250.25
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 美国9
+- name: 加拿大9
   type: ss
-  server: 8.221.105.152
+  server: 47.89.193.25
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 美国10
   type: ss
-  server: 199.127.152.15
-  port: 18443
-  cipher: aes-256-gcm
-  password: kito1TZGtKyqAOQ8+BNvkz7cssg8gVIV
+  server: 198.46.171.187
+  port: 23331
+  cipher: chacha20-ietf-poly1305
+  password: A6034C4106C14A54EBB79A3F9B843297
 - name: 新加坡11
   type: ss
-  server: 103.115.17.123
+  server: 89.125.70.116
   port: 8388
   cipher: aes-256-gcm
-  password: jEhd3dSKT3GqDmwQ
+  password: rpSIZJOtJgx0qEQa
 - name: 日本12
   type: ss
-  server: 103.115.18.249
+  server: 212.192.221.50
   port: 8388
   cipher: aes-256-gcm
-  password: EoR2iLHWnzUAuzXJ
+  password: 9oR1efIylxuoGt0J
 - name: 香港13
   type: ss
-  server: 91.149.236.210
+  server: 91.149.237.230
   port: 8388
   cipher: aes-256-gcm
-  password: 9F9jfB1tJkU9mKxZ
+  password: jXV1ou66sussshY0
 - name: 台湾14
   type: ss
   server: 46.29.166.106
@@ -125,31 +125,13 @@ proxies:
   port: 18443
   cipher: aes-256-gcm
   password: BCUpLQqELzCOcX9GnNXn8k0/tkH62agk
-- name: 西班牙21
-  type: ss
-  server: 46.29.166.157
-  port: 18443
-  cipher: aes-256-gcm
-  password: BCUpLQqELzCOcX9GnNXn8k0/tkH62agk
-- name: 香港22
+- name: 香港21
   type: ss
   server: 91.149.237.253
   port: 18443
   cipher: aes-256-gcm
   password: IiMpcTnv3eXVF6uHSHLuv7xNfE+9fYjy
-- name: 俄罗斯23
-  type: ss
-  server: 185.22.152.247
-  port: 18443
-  cipher: aes-256-gcm
-  password: P/Jys9CewibUc+jtyT+EhQnZ8mwGIgT7
-- name: 加拿大24
-  type: ss
-  server: 193.58.120.141
-  port: 18443
-  cipher: aes-256-gcm
-  password: dmJDtsxs41dBer8X+7idvkvMQHqJuwRb
-- name: 法国25
+- name: 俄罗斯22
   type: ss
   server: 185.22.152.247
   port: 18443

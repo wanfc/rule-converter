@@ -846,8 +846,8 @@ HOST-SUFFIX, aws, GEO国外
 HOST-SUFFIX, apple, GEO国外
 HOST-SUFFIX, android, GEO国外
 HOST-SUFFIX, amazon, GEO国外
-HOST-SUFFIX, jetbrains.ru, GEO国外
-HOST-SUFFIX, tibetsupportgroup.org, GEO国外
+HOST-SUFFIX, jetbrains.org, GEO国外
+HOST-SUFFIX, okx.cab, GEO国外
 HOST-SUFFIX, 12joursdecadeauxdeitunes.com, GEO国外
 HOST-SUFFIX, 12vpn.com, GEO国外
 HOST-SUFFIX, 12vpn.net, GEO国外
@@ -2117,6 +2117,7 @@ HOST-SUFFIX, ziggo.nl, GEO国外
 HOST-SUFFIX, zibacity.com, GEO国外
 HOST-SUFFIX, zi.media, GEO国外
 HOST-SUFFIX, zhuzhushipin-app.com, GEO国外
+HOST-SUFFIX, alibabacloudsso.com, GEO国外
 HOST-SUFFIX, alicloud.com, GEO国外
 HOST-SUFFIX, alienware.ae, GEO国外
 HOST-SUFFIX, alienware.at, GEO国外
@@ -4861,7 +4862,7 @@ HOST-SUFFIX, bmw-motorrad.rs, GEO国外
 HOST-SUFFIX, bmw-motorrad.ru, GEO国外
 HOST-SUFFIX, bmw-motorrad.sa, GEO国外
 HOST-SUFFIX, bmw-motorrad.se, GEO国外
-HOST-SUFFIX, bmw-motorrad.si, GEO国外
+HOST-SUFFIX, jira.com, GEO国外
 HOST-SUFFIX, bmw-motorrad.sk, GEO国外
 HOST-SUFFIX, bmw-motorrad.sv, GEO国外
 HOST-SUFFIX, bmw-motorrad.tw, GEO国外
@@ -5923,7 +5924,7 @@ HOST-SUFFIX, cdn77.org, GEO国外
 HOST-SUFFIX, cdnblackmyth.club, GEO国外
 HOST-SUFFIX, cdninstagram.com, GEO国外
 HOST-SUFFIX, cdnjs.com, GEO国外
-HOST-SUFFIX, cdnlab.live, GEO国外
+HOST-SUFFIX, jitsi.org, GEO国外
 HOST-SUFFIX, cdnmail.ru, GEO国外
 HOST-SUFFIX, cdnmhws.cc, GEO国外
 HOST-SUFFIX, cdnmhwscc.vip, GEO国外
@@ -13117,7 +13118,7 @@ HOST-SUFFIX, infinitetoons.com, GEO国外
 HOST-SUFFIX, infinitetube.com, GEO国外
 HOST-SUFFIX, infinityward.com, GEO国外
 HOST-SUFFIX, influencersgonewild.com, GEO国外
-HOST-SUFFIX, jitouch.com, GEO国外
+HOST-SUFFIX, info-graf.fr, GEO国外
 HOST-SUFFIX, infocert.digital, GEO国外
 HOST-SUFFIX, infocert.it, GEO国外
 HOST-SUFFIX, xiaomiflash.com, GEO国外
@@ -14008,8 +14009,8 @@ HOST-SUFFIX, jetbrains.cloud, GEO国外
 HOST-SUFFIX, jetbrains.com, GEO国外
 HOST-SUFFIX, jetbrains.dev, GEO国外
 HOST-SUFFIX, jetbrains.net, GEO国外
-HOST-SUFFIX, jetbrains.org, GEO国外
 HOST-SUFFIX, 000webhost.com, GEO国外
+HOST-SUFFIX, jetbrains.ru, GEO国外
 HOST-SUFFIX, jetbrains.space, GEO国外
 HOST-SUFFIX, jetbrains.team, GEO国外
 HOST-SUFFIX, jetfuelapp.com, GEO国外
@@ -14045,10 +14046,10 @@ HOST-SUFFIX, jinrizhiyi.news, GEO国外
 HOST-SUFFIX, jintian.net, GEO国外
 HOST-SUFFIX, jinx.com, GEO国外
 HOST-SUFFIX, jira-tcsbank.ru, GEO国外
-HOST-SUFFIX, jira.com, GEO国外
-HOST-SUFFIX, info-graf.fr, GEO国外
+HOST-SUFFIX, bmw-motorrad.si, GEO国外
 HOST-SUFFIX, 12diasderegalosdeitunes.pe, GEO国外
-HOST-SUFFIX, visaeverywhereshop.com, GEO国外
+HOST-SUFFIX, cdnlab.live, GEO国外
+HOST-SUFFIX, jiuse.ai, GEO国外
 HOST-SUFFIX, xbox360.eu, GEO国外
 HOST-SUFFIX, jiuse.icu, GEO国外
 HOST-SUFFIX, jiuse.io, GEO国外
@@ -18108,7 +18109,7 @@ HOST-SUFFIX, okx-dns.com, GEO国外
 HOST-SUFFIX, okx-dns1.com, GEO国外
 HOST-SUFFIX, okx-dns2.com, GEO国外
 HOST-SUFFIX, okx.ac, GEO国外
-HOST-SUFFIX, okx.cab, GEO国外
+HOST-SUFFIX, jitouch.com, GEO国外
 HOST-SUFFIX, okx.com, GEO国外
 HOST-SUFFIX, whitesaas.com, GEO国外
 HOST-SUFFIX, older-women-movies.com, GEO国外
@@ -23166,7 +23167,7 @@ HOST-SUFFIX, tibetpolicy.eu, GEO国外
 HOST-SUFFIX, vpnhub.com, GEO国外
 HOST-SUFFIX, tibetsociety.com, GEO国外
 HOST-SUFFIX, tibetsun.com, GEO国外
-HOST-SUFFIX, jitsi.org, GEO国外
+HOST-SUFFIX, tibetsupportgroup.org, GEO国外
 HOST-SUFFIX, tibetswiss.ch, GEO国外
 HOST-SUFFIX, tibettelegraph.com, GEO国外
 HOST-SUFFIX, tibettimes.net, GEO国外
@@ -24620,7 +24621,7 @@ HOST-SUFFIX, visaeurope.at, GEO国外
 HOST-SUFFIX, visaeurope.ch, GEO国外
 HOST-SUFFIX, visaeurope.lu, GEO国外
 HOST-SUFFIX, visaeurope.si, GEO国外
-HOST-SUFFIX, jiuse.ai, GEO国外
+HOST-SUFFIX, visaeverywhereshop.com, GEO国外
 HOST-SUFFIX, visafintechfasttrack.com, GEO国外
 HOST-SUFFIX, visafulfillment.com, GEO国外
 HOST-SUFFIX, visagiftcard.us, GEO国外

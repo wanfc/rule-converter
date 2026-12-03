@@ -47,7 +47,6 @@ HOST, api.viu.now.com, GEO国外
 HOST, apkmirror.disqus.com, GEO国外
 HOST, apl-hamivideo.cdn.hinet.net, GEO国外
 HOST, apple-tv-plus-press.apple.com, GEO国外
-HOST, apple.com.akadns.net, GEO国外
 HOST, appleworldwidedeveloper.hb-api.omtrdc.net, GEO国外
 HOST, appleworldwidedeveloper.sc.omtrdc.net, GEO国外
 HOST, appsgenaiserver-pa.clients.google.com, GEO国外
@@ -99,7 +98,6 @@ HOST, clients1.google.com, GEO国外
 HOST, cloudaicompanion.googleapis.com, GEO国外
 HOST, cloudcode-pa.googleapis.com, GEO国外
 HOST, cloudsync-prod.s3.amazonaws.com, GEO国外
-HOST, configuration-lb.ls-apple.com.akadns.net, GEO国外
 HOST, copilot-proxy.githubusercontent.com, GEO国外
 HOST, copilot-telemetry-service.githubusercontent.com, GEO国外
 HOST, copilot-telemetry.githubusercontent.com, GEO国外
@@ -411,7 +409,6 @@ HOST, psg-int-eastus.cloudapp.net, GEO国外
 HOST, pubg1.battleye.com, GEO国外
 HOST, public-us-pingsx.api.clonoth.com, GEO国外
 HOST, publicca.googleapis.com, GEO国外
-HOST, push-apple.com.akadns.net, GEO国外
 HOST, pvr-hamivideo.cdn.hinet.net, GEO国外
 HOST, q676790b.pmhcjk.com, GEO国外
 HOST, qualcomm.sc.omtrdc.net, GEO国外
@@ -764,7 +761,6 @@ HOST, wwis-dubc1-vip96.adobe.com, GEO国外
 HOST, wwis-dubc1-vip97.adobe.com, GEO国外
 HOST, wwis-dubc1-vip98.adobe.com, GEO国外
 HOST, wwis-dubc1-vip99.adobe.com, GEO国外
-HOST, www-cdn.icloud.com.akadns.net, GEO国外
 HOST, www.microsoft.com, GEO国外
 HOST, www.quora.com.cdn.cloudflare.net, GEO国外
 HOST, xtls.github.io, GEO国外

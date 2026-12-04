@@ -1,95 +1,77 @@
 proxies:
 - name: 电报频道:t.me/GieGie777
   type: ss
-  server: 3.36.122.11
+  server: 43.110.53.59
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 日本1
   type: ss
-  server: 13.124.183.182
+  server: 34.240.234.237
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 新加坡2
   type: ss
-  server: 47.251.181.62
+  server: 34.240.243.115
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 美国3
+- name: 日本3
   type: ss
-  server: 47.77.203.69
+  server: 47.250.217.116
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 美国4
+- name: 台湾4
   type: ss
-  server: 47.251.175.250
+  server: 52.212.172.80
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 加拿大5
+- name: 香港5
   type: ss
-  server: 47.251.126.39
+  server: 47.250.141.27
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 日本6
+- name: 韩国6
   type: ss
-  server: 13.125.41.121
+  server: 47.250.219.141
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 台湾7
-  type: ss
-  server: 3.250.48.205
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 香港8
-  type: ss
-  server: 108.129.197.34
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 美国9
-  type: ss
-  server: 47.251.250.25
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 美国10
+- name: 美国7
   type: ss
   server: 166.88.186.174
   port: 8388
   cipher: aes-256-gcm
   password: W7ZNYX46Uzo3DCiK
-- name: 新加坡11
+- name: 新加坡8
   type: ss
   server: 103.115.17.193
   port: 8388
   cipher: aes-256-gcm
   password: GCnvjeJ9cYheKmSm
-- name: 日本12
+- name: 日本9
   type: ss
   server: 167.17.179.9
   port: 8388
   cipher: aes-256-gcm
   password: gEn69LY5Vd9698rf
-- name: 香港13
+- name: 香港10
   type: ss
   server: 45.144.174.80
   port: 8388
   cipher: aes-256-gcm
   password: YamdfQ3mWJtwR7h3
-- name: 意大利14
+- name: 意大利11
   type: ss
   server: 212.60.5.153
   port: 8388
   cipher: aes-256-gcm
   password: PMaWKfOrCdResU4Zi/RFb6gbbrRw5FkP
-- name: 加拿大15
+- name: 加拿大12
   type: ss
   server: 166.1.228.202
   port: 8388

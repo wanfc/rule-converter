@@ -7,70 +7,70 @@ proxies:
   password: amazonskr05
 - name: 台湾1
   type: ss
-  server: 108.130.116.197
+  server: 47.250.162.67
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 韩国2
-  type: ss
-  server: 47.250.217.116
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 日本3
-  type: ss
-  server: 47.250.51.167
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 香港4
-  type: ss
-  server: 34.240.233.34
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 日本5
+- name: 日本2
   type: ss
   server: 47.250.37.244
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
+- name: 日本3
+  type: ss
+  server: 13.124.183.182
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 韩国4
+  type: ss
+  server: 3.250.12.96
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 香港5
+  type: ss
+  server: 47.250.217.116
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
 - name: 新加坡6
   type: ss
-  server: 47.250.209.214
+  server: 3.250.75.246
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 美国7
   type: ss
-  server: 199.127.152.37
+  server: 166.88.186.70
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: NFZAYvnQXwile7734oc29S
+  password: KGFBLxiBDjaCnq22ZXgQzF
 - name: 新加坡8
   type: ss
-  server: 103.115.17.193
+  server: 194.87.41.228
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: 3f0WaDdGrH08WaAjYUSHsn
+  password: JU2q16VbzePsdasZEbPXWT
 - name: 日本9
   type: ss
-  server: 167.17.179.141
+  server: 103.115.18.88
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: wZMrP9NAAYp7RVDmqUjnEg
+  password: 0B3jjobcauNj7T9MQvjvls
 - name: 香港10
   type: ss
-  server: 91.149.237.222
+  server: 91.149.236.53
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: dWCGkTcOaSWCXCFsL9fe2r
+  password: OCgJS1e4uikcNpqiu0hcf1
 - name: 英国11
   type: ss
-  server: 78.17.188.164
+  server: 89.125.151.127
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: Vvt1J34srEvKr66XjBV8o1
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 - name: 意大利12
   type: ss
   server: 212.60.5.153
@@ -79,7 +79,7 @@ proxies:
   password: PMaWKfOrCdResU4Zi/RFb6gbbrRw5FkP
 - name: 加拿大13
   type: ss
-  server: 166.1.228.202
+  server: 212.193.6.205
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: NuKJhg591jndM4gnbzJWIH
+  password: qXOkXQ1RuWoCcruQEaeJ9u

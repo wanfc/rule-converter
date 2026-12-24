@@ -1,61 +1,61 @@
 proxies:
 - name: 电报频道:t.me/GieGie777
   type: ss
-  server: 47.85.89.19
+  server: 47.85.52.164
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 日本1
+- name: 美国1
   type: ss
-  server: 3.67.133.231
+  server: 47.89.188.13
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 新加坡2
+- name: 日本2
   type: ss
-  server: 47.250.160.235
+  server: 43.110.37.255
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 日本3
+- name: 韩国3
   type: ss
-  server: 47.250.163.245
+  server: 13.127.205.181
+  port: 80
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 台湾4
+  type: ss
+  server: 13.228.24.17
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 美国4
+- name: 新加坡5
   type: ss
-  server: 47.85.90.197
+  server: 172.237.14.116
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 台湾5
+- name: 日本6
   type: ss
-  server: 47.250.121.148
+  server: 8.209.125.249
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 香港6
+- name: 香港7
   type: ss
-  server: 13.233.129.79
-  port: 443
+  server: 16.176.180.36
+  port: 80
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 加拿大7
+- name: 美国8
   type: ss
-  server: 47.85.91.167
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 韩国8
-  type: ss
-  server: 13.207.40.55
+  server: 47.85.3.14
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 美国9
   type: ss
-  server: 47.85.3.14
+  server: 8.221.96.20
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05

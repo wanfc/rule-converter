@@ -175,6 +175,7 @@ HOST-SUFFIX, searchgpt.com, 国外AI
 HOST-SUFFIX, sider.ai, 国外AI
 HOST-SUFFIX, sora.com, 国外AI
 HOST-SUFFIX, spicywriter.com, 国外AI
+HOST-SUFFIX, stitch.google.com, 国外AI
 HOST-SUFFIX, stitch.withgoogle.com, 国外AI
 HOST-SUFFIX, suno.ai, 国外AI
 HOST-SUFFIX, suno.com, 国外AI
@@ -249,5 +250,6 @@ HOST, production-copilot-host-westus.webpubsub.azure.com, 国外AI
 HOST, production-openaicom-storage.azureedge.net, 国外AI
 HOST, robinfrontend-pa.googleapis.com, 国外AI
 HOST, servd-anthropic-website.b-cdn.net, 国外AI
+HOST, stitch.googleapis.com, 国外AI
 HOST, webchannel-alkalimakersuite-pa.clients.google.com, 国外AI
 HOST, webchannel-alkalimakersuite-pa.clients6.google.com, 国外AI

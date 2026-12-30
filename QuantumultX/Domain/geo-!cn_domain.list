@@ -19716,6 +19716,7 @@ HOST-SUFFIX, regex101.com, GEO国外
 HOST-SUFFIX, regiongold.com, GEO国外
 HOST-SUFFIX, registerhulu.com, GEO国外
 HOST-SUFFIX, registeridm.com, GEO国外
+HOST-SUFFIX, regprivate.ru, GEO国外
 HOST-SUFFIX, reiporno.com, GEO国外
 HOST-SUFFIX, relap.mail.ru, GEO国外
 HOST-SUFFIX, relateiq.com, GEO国外
@@ -21687,6 +21688,7 @@ HOST-SUFFIX, steelbrick.com, GEO国外
 HOST-SUFFIX, steemit.com, GEO国外
 HOST-SUFFIX, steezylist.com, GEO国外
 HOST-SUFFIX, steganos.com, GEO国外
+HOST-SUFFIX, stel.com, GEO国外
 HOST-SUFFIX, stellasora.global, GEO国外
 HOST-SUFFIX, stellasora.jp, GEO国外
 HOST-SUFFIX, stepdaughter.love, GEO国外
@@ -23563,6 +23565,7 @@ HOST-SUFFIX, v2.help, GEO国外
 HOST-SUFFIX, v2.hysteria.network, GEO国外
 HOST-SUFFIX, v2ex.co, GEO国外
 HOST-SUFFIX, v2ex.com, GEO国外
+HOST-SUFFIX, v2ex.pro, GEO国外
 HOST-SUFFIX, v2fly.org, GEO国外
 HOST-SUFFIX, v2ph.com, GEO国外
 HOST-SUFFIX, v2ray.com, GEO国外
@@ -26300,11 +26303,16 @@ HOST-SUFFIX, youtube.co.hu, GEO国外
 HOST-SUFFIX, youtube.co.id, GEO国外
 HOST-SUFFIX, youtube.co.il, GEO国外
 HOST-SUFFIX, youtube.co.in, GEO国外
+HOST-SUFFIX, youtube.co.it, GEO国外
 HOST-SUFFIX, youtube.co.jp, GEO国外
 HOST-SUFFIX, youtube.co.ke, GEO国外
 HOST-SUFFIX, youtube.co.kr, GEO国外
 HOST-SUFFIX, youtube.co.ma, GEO国外
+HOST-SUFFIX, youtube.co.me, GEO国外
+HOST-SUFFIX, youtube.co.ni, GEO国外
+HOST-SUFFIX, youtube.co.nl, GEO国外
 HOST-SUFFIX, youtube.co.nz, GEO国外
+HOST-SUFFIX, youtube.co.rs, GEO国外
 HOST-SUFFIX, youtube.co.th, GEO国外
 HOST-SUFFIX, youtube.co.tz, GEO国外
 HOST-SUFFIX, youtube.co.ug, GEO国外
@@ -26322,6 +26330,7 @@ HOST-SUFFIX, youtube.com.bo, GEO国外
 HOST-SUFFIX, youtube.com.br, GEO国外
 HOST-SUFFIX, youtube.com.by, GEO国外
 HOST-SUFFIX, youtube.com.co, GEO国外
+HOST-SUFFIX, youtube.com.cy, GEO国外
 HOST-SUFFIX, youtube.com.do, GEO国外
 HOST-SUFFIX, youtube.com.ec, GEO国外
 HOST-SUFFIX, youtube.com.ee, GEO国外
@@ -26335,6 +26344,7 @@ HOST-SUFFIX, youtube.com.hn, GEO国外
 HOST-SUFFIX, youtube.com.hr, GEO国外
 HOST-SUFFIX, youtube.com.jm, GEO国外
 HOST-SUFFIX, youtube.com.jo, GEO国外
+HOST-SUFFIX, youtube.com.kh, GEO国外
 HOST-SUFFIX, youtube.com.kw, GEO国外
 HOST-SUFFIX, youtube.com.lb, GEO国外
 HOST-SUFFIX, youtube.com.lv, GEO国外
@@ -26367,6 +26377,7 @@ HOST-SUFFIX, youtube.cr, GEO国外
 HOST-SUFFIX, youtube.cz, GEO国外
 HOST-SUFFIX, youtube.de, GEO国外
 HOST-SUFFIX, youtube.dk, GEO国外
+HOST-SUFFIX, youtube.ec, GEO国外
 HOST-SUFFIX, youtube.ee, GEO国外
 HOST-SUFFIX, youtube.es, GEO国外
 HOST-SUFFIX, youtube.fi, GEO国外
@@ -26375,8 +26386,10 @@ HOST-SUFFIX, youtube.ge, GEO国外
 HOST-SUFFIX, youtube.gr, GEO国外
 HOST-SUFFIX, youtube.gt, GEO国外
 HOST-SUFFIX, youtube.hk, GEO国外
+HOST-SUFFIX, youtube.hn, GEO国外
 HOST-SUFFIX, youtube.hr, GEO国外
 HOST-SUFFIX, youtube.hu, GEO国外
+HOST-SUFFIX, youtube.id, GEO国外
 HOST-SUFFIX, youtube.ie, GEO国外
 HOST-SUFFIX, youtube.in, GEO国外
 HOST-SUFFIX, youtube.iq, GEO国外
@@ -26387,6 +26400,7 @@ HOST-SUFFIX, youtube.jp, GEO国外
 HOST-SUFFIX, youtube.kr, GEO国外
 HOST-SUFFIX, youtube.kz, GEO国外
 HOST-SUFFIX, youtube.la, GEO国外
+HOST-SUFFIX, youtube.li, GEO国外
 HOST-SUFFIX, youtube.lk, GEO国外
 HOST-SUFFIX, youtube.lt, GEO国外
 HOST-SUFFIX, youtube.lu, GEO国外
@@ -26428,6 +26442,7 @@ HOST-SUFFIX, youtube.ua, GEO国外
 HOST-SUFFIX, youtube.ug, GEO国外
 HOST-SUFFIX, youtube.uy, GEO国外
 HOST-SUFFIX, youtube.vn, GEO国外
+HOST-SUFFIX, youtubebrandcast.com, GEO国外
 HOST-SUFFIX, youtubecisco.com, GEO国外
 HOST-SUFFIX, youtubeeducation.com, GEO国外
 HOST-SUFFIX, youtubefanfest.com, GEO国外
@@ -26440,6 +26455,8 @@ HOST-SUFFIX, youtubego.id, GEO国外
 HOST-SUFFIX, youtubego.in, GEO国外
 HOST-SUFFIX, youtubekids.com, GEO国外
 HOST-SUFFIX, youtubemobilesupport.com, GEO国外
+HOST-SUFFIX, youtubemusic.com, GEO国外
+HOST-SUFFIX, youtubetv.com, GEO国外
 HOST-SUFFIX, youversion.com, GEO国外
 HOST-SUFFIX, youversionapi.com, GEO国外
 HOST-SUFFIX, youwin.com, GEO国外
@@ -26875,6 +26892,7 @@ HOST, ntppool2.time.nl, GEO国外
 HOST, o1158394.ingest.us.sentry.io, GEO国外
 HOST, o207216.ingest.sentry.io, GEO国外
 HOST, o207216.ingest.us.sentry.io, GEO国外
+HOST, o30969.ingest.us.sentry.io, GEO国外
 HOST, o33249.ingest.sentry.io, GEO国外
 HOST, o33249.ingest.us.sentry.io, GEO国外
 HOST, o4504926511693824.ingest.sentry.io, GEO国外

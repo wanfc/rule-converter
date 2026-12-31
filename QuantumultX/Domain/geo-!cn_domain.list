@@ -920,9 +920,12 @@ HOST-SUFFIX, adpl.org.hk, GEO国外
 HOST-SUFFIX, adporn.cc, GEO国外
 HOST-SUFFIX, adpornu.xyz, GEO国外
 HOST-SUFFIX, ads-api.duolingo.com, GEO国外
+HOST-SUFFIX, ads-api.tiktok.com, GEO国外
 HOST-SUFFIX, ads-pixiv.net, GEO国外
+HOST-SUFFIX, ads-sg.tiktok.com, GEO国外
 HOST-SUFFIX, ads-twitter.com, GEO国外
 HOST-SUFFIX, ads.sber.ru, GEO国外
+HOST-SUFFIX, ads.tiktok.com, GEO国外
 HOST-SUFFIX, ads.viqeo.tv, GEO国外
 HOST-SUFFIX, ads.yahoo.com, GEO国外
 HOST-SUFFIX, ads.yandex.ru, GEO国外
@@ -1732,6 +1735,7 @@ HOST-SUFFIX, analscreen.com, GEO国外
 HOST-SUFFIX, analtime.org, GEO国外
 HOST-SUFFIX, analvids.com, GEO国外
 HOST-SUFFIX, analytics-alv.google.com, GEO国外
+HOST-SUFFIX, analytics-sg.tiktok.com, GEO国外
 HOST-SUFFIX, analytics.cloud.unity3d.com, GEO国外
 HOST-SUFFIX, analytics.facebook.com, GEO国外
 HOST-SUFFIX, analytics.tiktok.com, GEO国外
@@ -2243,6 +2247,7 @@ HOST-SUFFIX, applexpo.net, GEO国外
 HOST-SUFFIX, applezh.com, GEO国外
 HOST-SUFFIX, applf.com, GEO国外
 HOST-SUFFIX, applfe.com, GEO国外
+HOST-SUFFIX, applicationinsights.azure.com, GEO国外
 HOST-SUFFIX, applicationinsights.io, GEO国外
 HOST-SUFFIX, applicationinsights.net, GEO国外
 HOST-SUFFIX, applle.com, GEO国外
@@ -12400,7 +12405,6 @@ HOST-SUFFIX, imtagram.com, GEO国外
 HOST-SUFFIX, imtintl.com, GEO国外
 HOST-SUFFIX, imzog.com, GEO国外
 HOST-SUFFIX, in-bank.ru, GEO国外
-HOST-SUFFIX, in.applicationinsights.azure.com, GEO国外
 HOST-SUFFIX, inaporn.com, GEO国外
 HOST-SUFFIX, inasian.club, GEO国外
 HOST-SUFFIX, inbox.ru, GEO国外
@@ -12563,6 +12567,7 @@ HOST-SUFFIX, instgram.com, GEO国外
 HOST-SUFFIX, institut-tibetain.org, GEO国外
 HOST-SUFFIX, instituteofwar.org, GEO国外
 HOST-SUFFIX, insuyo.xyz, GEO国外
+HOST-SUFFIX, int-azure-api.net, GEO国外
 HOST-SUFFIX, intagram.com, GEO国外
 HOST-SUFFIX, intagrm.com, GEO国外
 HOST-SUFFIX, intc.com, GEO国外
@@ -16419,6 +16424,7 @@ HOST-SUFFIX, namethatporn.com, GEO国外
 HOST-SUFFIX, namethatpornad.com, GEO国外
 HOST-SUFFIX, namu.wiki, GEO国外
 HOST-SUFFIX, nan-net.com, GEO国外
+HOST-SUFFIX, nano.org, GEO国外
 HOST-SUFFIX, nanopool.org, GEO国外
 HOST-SUFFIX, nantobank.co.jp, GEO国外
 HOST-SUFFIX, nanyang.com, GEO国外
@@ -21616,6 +21622,7 @@ HOST-SUFFIX, starlink.com, GEO国外
 HOST-SUFFIX, starott.com, GEO国外
 HOST-SUFFIX, starp2p.com, GEO国外
 HOST-SUFFIX, starplus.com, GEO国外
+HOST-SUFFIX, starrails.com, GEO国外
 HOST-SUFFIX, starship-ent.com, GEO国外
 HOST-SUFFIX, starsze.icu, GEO国外
 HOST-SUFFIX, start.com, GEO国外
@@ -23509,6 +23516,7 @@ HOST-SUFFIX, ustream.tv, GEO国外
 HOST-SUFFIX, usvimosquito.com, GEO国外
 HOST-SUFFIX, usvimosquitoproject.com, GEO国外
 HOST-SUFFIX, utdstc.com, GEO国外
+HOST-SUFFIX, utopia.cool, GEO国外
 HOST-SUFFIX, utopianpal.com, GEO国外
 HOST-SUFFIX, uug22.com, GEO国外
 HOST-SUFFIX, uug23.com, GEO国外
@@ -24225,6 +24233,7 @@ HOST-SUFFIX, vmwsalesrewards.com, GEO国外
 HOST-SUFFIX, vmwservices.com, GEO国外
 HOST-SUFFIX, vmwxw.com, GEO国外
 HOST-SUFFIX, vnanchoi.ca, GEO国外
+HOST-SUFFIX, vneshtbank.ru, GEO国外
 HOST-SUFFIX, vnet.link, GEO国外
 HOST-SUFFIX, vnware.net, GEO国外
 HOST-SUFFIX, voa.gov, GEO国外
@@ -24989,6 +24998,7 @@ HOST-SUFFIX, wilsoncenter.org, GEO国外
 HOST-SUFFIX, wimpmusic.com, GEO国外
 HOST-SUFFIX, windows, GEO国外
 HOST-SUFFIX, windows-int.net, GEO国外
+HOST-SUFFIX, windows-ppe.net, GEO国外
 HOST-SUFFIX, windows.com, GEO国外
 HOST-SUFFIX, windows.net, GEO国外
 HOST-SUFFIX, windows.nl, GEO国外
@@ -26744,6 +26754,7 @@ HOST, adblogger.vk.ru, GEO国外
 HOST, adeventtracker.spotify.com, GEO国外
 HOST, adfstat.yandex.ru, GEO国外
 HOST, adobeereg.com, GEO国外
+HOST, ads-api.twitter.com, GEO国外
 HOST, ads-gate.wildberries.ru, GEO国外
 HOST, ads-img.mozilla.org, GEO国外
 HOST, ads-integration.rustore.ru, GEO国外
@@ -26833,7 +26844,6 @@ HOST, courses.myecnu.org, GEO国外
 HOST, crl.versign.net, GEO国外
 HOST, databank.worldbank.org, GEO国外
 HOST, datarouter.apps.netherrealm.com, GEO国外
-HOST, dc.applicationinsights.azure.com, GEO国外
 HOST, dc.services.visualstudio.com, GEO国外
 HOST, deribit.cdn.prismic.io, GEO国外
 HOST, deutschewelle.h-cdn.com, GEO国外
@@ -26862,7 +26872,6 @@ HOST, informer.yandex.ru, GEO国外
 HOST, licdn.cn.cdn20.com, GEO国外
 HOST, link.theplatform.com, GEO国外
 HOST, live-patreon-marketing.pantheonsite.io, GEO国外
-HOST, live.applicationinsights.azure.com, GEO国外
 HOST, log.strm.yandex.ru, GEO国外
 HOST, loyalnost-adv.ozon.ru, GEO国外
 HOST, marketing-info.wildberries.ru, GEO国外
@@ -26954,6 +26963,8 @@ HOST, stats.dev.telega.info, GEO国外
 HOST, stats.rustore.ru, GEO国外
 HOST, stats.telega.info, GEO国外
 HOST, stats.vk-portal.net, GEO国外
+HOST, stats.wordpress.com, GEO国外
+HOST, stats.wp.com, GEO国外
 HOST, stdtime.gov.hk, GEO国外
 HOST, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, GEO国外
 HOST, supercell.helpshift.com, GEO国外

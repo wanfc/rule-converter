@@ -33,6 +33,7 @@ HOST-SUFFIX, artixlinux.org, 全球开发者
 HOST-SUFFIX, askubuntu.com, 全球开发者
 HOST-SUFFIX, atom.io, 全球开发者
 HOST-SUFFIX, atscaleconference.com, 全球开发者
+HOST-SUFFIX, azurecr.cn, 全球开发者
 HOST-SUFFIX, azurecr.io, 全球开发者
 HOST-SUFFIX, badgen.net, 全球开发者
 HOST-SUFFIX, bintray.com, 全球开发者
@@ -705,6 +706,8 @@ HOST, psg-int-centralus.cloudapp.net, 全球开发者
 HOST, psg-int-eastus.cloudapp.net, 全球开发者
 HOST, rink.hockeyapp.net, 全球开发者
 HOST, rt.services.visualstudio.com, 全球开发者
+HOST, stats.wordpress.com, 全球开发者
+HOST, stats.wp.com, 全球开发者
 HOST, sundry-star-net-geo.trafficmanager.net, 全球开发者
 HOST, update.crashlytics.com, 全球开发者
 HOST, vscode-sync-insiders.trafficmanager.net, 全球开发者

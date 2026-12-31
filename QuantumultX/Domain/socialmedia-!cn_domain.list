@@ -10,6 +10,7 @@ HOST-SUFFIX, acheterfollowersinstagram.com, 外文社媒
 HOST-SUFFIX, ads-twitter.com, 外文社媒
 HOST-SUFFIX, adv.vk.com, 外文社媒
 HOST-SUFFIX, advancediddetection.com, 外文社媒
+HOST-SUFFIX, alive.bar, 外文社媒
 HOST-SUFFIX, analytics.facebook.com, 外文社媒
 HOST-SUFFIX, analytics.vk.com, 外文社媒
 HOST-SUFFIX, apiok.ru, 外文社媒
@@ -562,6 +563,7 @@ HOST-SUFFIX, twttr.net, 外文社媒
 HOST-SUFFIX, twvid.com, 外文社媒
 HOST-SUFFIX, userapi.com, 外文社媒
 HOST-SUFFIX, userapi.ru, 外文社媒
+HOST-SUFFIX, utopia.cool, 外文社媒
 HOST-SUFFIX, viewpointsfromfacebook.com, 外文社媒
 HOST-SUFFIX, vine.co, 外文社媒
 HOST-SUFFIX, vk-analytics.ru, 外文社媒
@@ -612,6 +614,7 @@ HOST-SUFFIX, zuckerberg.com, 外文社媒
 HOST-SUFFIX, zuckerberg.net, 外文社媒
 HOST, adblogger.vk.com, 外文社媒
 HOST, adblogger.vk.ru, 外文社媒
+HOST, ads-api.twitter.com, 外文社媒
 HOST, ads.vk.com, 外文社媒
 HOST, ads.vk.ru, 外文社媒
 HOST, adv.vk.ru, 外文社媒

@@ -550,6 +550,7 @@ HOST-SUFFIX, tencentcloud.com, 腾讯
 HOST-SUFFIX, tencentcloudapi.com, 腾讯
 HOST-SUFFIX, tencentcloudclub.com, 腾讯
 HOST-SUFFIX, tencentcloudcr.com, 腾讯
+HOST-SUFFIX, tencentcloudmaas.com, 腾讯
 HOST-SUFFIX, tencentcloudmarket.com, 腾讯
 HOST-SUFFIX, tencentcloudns.com, 腾讯
 HOST-SUFFIX, tencentcloudsec.com, 腾讯
@@ -569,6 +570,7 @@ HOST-SUFFIX, tencentelasticsearch.com, 腾讯
 HOST-SUFFIX, tencentgames.com, 腾讯
 HOST-SUFFIX, tencentid.com, 腾讯
 HOST-SUFFIX, tencentidentity.com, 腾讯
+HOST-SUFFIX, tencentmaas.com, 腾讯
 HOST-SUFFIX, tencentmiying.com, 腾讯
 HOST-SUFFIX, tencentmusic.com, 腾讯
 HOST-SUFFIX, tencentproxy.com, 腾讯

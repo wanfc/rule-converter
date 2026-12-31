@@ -11,6 +11,9 @@ HOST-SUFFIX, activity04.com, 字节跳动
 HOST-SUFFIX, activity05.com, 字节跳动
 HOST-SUFFIX, activitybyte.com, 字节跳动
 HOST-SUFFIX, ad.toutiao.com, 字节跳动
+HOST-SUFFIX, ads-api.tiktok.com, 字节跳动
+HOST-SUFFIX, ads-sg.tiktok.com, 字节跳动
+HOST-SUFFIX, ads.tiktok.com, 字节跳动
 HOST-SUFFIX, ai-guardrail.com, 字节跳动
 HOST-SUFFIX, ai-guardrail.com.cn, 字节跳动
 HOST-SUFFIX, ai-kaleidoscope.com, 字节跳动
@@ -24,6 +27,7 @@ HOST-SUFFIX, ali-restore.net, 字节跳动
 HOST-SUFFIX, amemv.cn, 字节跳动
 HOST-SUFFIX, amemv.com, 字节跳动
 HOST-SUFFIX, amemv.net, 字节跳动
+HOST-SUFFIX, analytics-sg.tiktok.com, 字节跳动
 HOST-SUFFIX, analytics.tiktok.com, 字节跳动
 HOST-SUFFIX, anycross.com, 字节跳动
 HOST-SUFFIX, api-building.fun, 字节跳动
@@ -273,6 +277,7 @@ HOST-SUFFIX, dongchedi.com, 字节跳动
 HOST-SUFFIX, dongchediapp.com, 字节跳动
 HOST-SUFFIX, doubao-dev.com, 字节跳动
 HOST-SUFFIX, doubao.com, 字节跳动
+HOST-SUFFIX, doubao.link, 字节跳动
 HOST-SUFFIX, doubaoapps.com, 字节跳动
 HOST-SUFFIX, doubaocdn.com, 字节跳动
 HOST-SUFFIX, doubo03.com, 字节跳动

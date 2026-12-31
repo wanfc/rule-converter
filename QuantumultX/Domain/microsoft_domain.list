@@ -14,6 +14,7 @@ HOST-SUFFIX, api-extractor.com, 微软
 HOST-SUFFIX, apihub-internal.cn, 微软
 HOST-SUFFIX, apisof.net, 微软
 HOST-SUFFIX, appcenter.ms, 微软
+HOST-SUFFIX, applicationinsights.azure.com, 微软
 HOST-SUFFIX, applicationinsights.io, 微软
 HOST-SUFFIX, applicationinsights.net, 微软
 HOST-SUFFIX, appserviceenvironment.cn, 微软
@@ -87,6 +88,7 @@ HOST-SUFFIX, azurecosmosdb.info, 微软
 HOST-SUFFIX, azurecosmosdb.net, 微软
 HOST-SUFFIX, azurecr-test.cn, 微软
 HOST-SUFFIX, azurecr.cn, 微软
+HOST-SUFFIX, azurecr.io, 微软
 HOST-SUFFIX, azuredatabricks.net, 微软
 HOST-SUFFIX, azuredevopslaunch.com, 微软
 HOST-SUFFIX, azuredigitaltwin.com, 微软
@@ -246,9 +248,9 @@ HOST-SUFFIX, ie11.com, 微软
 HOST-SUFFIX, ie8.co, 微软
 HOST-SUFFIX, ie9.com, 微软
 HOST-SUFFIX, imaginecup.pl, 微软
-HOST-SUFFIX, in.applicationinsights.azure.com, 微软
 HOST-SUFFIX, ingads.com, 微软
 HOST-SUFFIX, insiderdevtour.com, 微软
+HOST-SUFFIX, int-azure-api.net, 微软
 HOST-SUFFIX, internetexplorer.co, 微软
 HOST-SUFFIX, internetexplorer.com, 微软
 HOST-SUFFIX, intunewiki.com, 微软
@@ -600,6 +602,7 @@ HOST-SUFFIX, wbd.ms, 微软
 HOST-SUFFIX, what-fan.net, 微软
 HOST-SUFFIX, windows, 微软
 HOST-SUFFIX, windows-int.net, 微软
+HOST-SUFFIX, windows-ppe.net, 微软
 HOST-SUFFIX, windows.com, 微软
 HOST-SUFFIX, windows.net, 微软
 HOST-SUFFIX, windows.nl, 微软
@@ -652,7 +655,6 @@ HOST, collaborateppe.download.prss.microsoft.com, 微软
 HOST, copilot-telemetry-service.githubusercontent.com, 微软
 HOST, copilot-telemetry.githubusercontent.com, 微软
 HOST, ctldl.windowsupdate.com, 微软
-HOST, dc.applicationinsights.azure.com, 微软
 HOST, dc.services.visualstudio.com, 微软
 HOST, developer.microsoft.com, 微软
 HOST, download.microsoft.com, 微软
@@ -673,7 +675,6 @@ HOST, itacademy.download.prss.microsoft.com, 微软
 HOST, itacademyuat.download.prss.microsoft.com, 微软
 HOST, lex.download.prss.microsoft.com, 微软
 HOST, lexuat.download.prss.microsoft.com, 微软
-HOST, live.applicationinsights.azure.com, 微软
 HOST, mbs.download.prss.microsoft.com, 微软
 HOST, mpnbenefits.download.prss.microsoft.com, 微软
 HOST, mpnbenefitsrtl.download.prss.microsoft.com, 微软

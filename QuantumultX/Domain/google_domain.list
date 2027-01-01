@@ -11,6 +11,7 @@ HOST-SUFFIX, admeld.com, Google
 HOST-SUFFIX, admob-cn.com, Google
 HOST-SUFFIX, admob.com, Google
 HOST-SUFFIX, ads.youtube.com, Google
+HOST-SUFFIX, adsbygoogle.com, Google
 HOST-SUFFIX, adsense.com, Google
 HOST-SUFFIX, adsensecustomsearchads.com, Google
 HOST-SUFFIX, adsenseformobileapps.com, Google
@@ -474,6 +475,7 @@ HOST-SUFFIX, googleearth.com, Google
 HOST-SUFFIX, googlefiber.com, Google
 HOST-SUFFIX, googlefiber.net, Google
 HOST-SUFFIX, googlefinland.com, Google
+HOST-SUFFIX, googlegroups.com, Google
 HOST-SUFFIX, googlemail.com, Google
 HOST-SUFFIX, googlemaps.com, Google
 HOST-SUFFIX, googleoptimize-cn.com, Google

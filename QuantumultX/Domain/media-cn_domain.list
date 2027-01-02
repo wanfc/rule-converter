@@ -48,9 +48,15 @@ HOST-SUFFIX, bowangcaijing.cn, 中文传媒
 HOST-SUFFIX, btime.com, 中文传媒
 HOST-SUFFIX, caijing.com.cn, 中文传媒
 HOST-SUFFIX, cailianpress.com, 中文传媒
+HOST-SUFFIX, caiwennews.com, 中文传媒
 HOST-SUFFIX, caixin.com, 中文传媒
 HOST-SUFFIX, cankaoxiaoxi.com, 中文传媒
+HOST-SUFFIX, cb.com.cn, 中文传媒
 HOST-SUFFIX, cbinews.com, 中文传媒
+HOST-SUFFIX, cbjai.com.cn, 中文传媒
+HOST-SUFFIX, cbndata.com, 中文传媒
+HOST-SUFFIX, cbnet.com.cn, 中文传媒
+HOST-SUFFIX, cbnweek.com, 中文传媒
 HOST-SUFFIX, ccidcom.com, 中文传媒
 HOST-SUFFIX, ccn.com.cn, 中文传媒
 HOST-SUFFIX, ccreports.com.cn, 中文传媒
@@ -99,10 +105,13 @@ HOST-SUFFIX, ckxx.net, 中文传媒
 HOST-SUFFIX, cls.cn, 中文传媒
 HOST-SUFFIX, cmgadx.com, 中文传媒
 HOST-SUFFIX, cneo.com.cn, 中文传媒
+HOST-SUFFIX, cnfin.com, 中文传媒
 HOST-SUFFIX, cnfol.com, 中文传媒
 HOST-SUFFIX, cnfolimg.com, 中文传媒
 HOST-SUFFIX, cnfood.cn, 中文传媒
 HOST-SUFFIX, cnhubei.com, 中文传媒
+HOST-SUFFIX, cnii.com.cn, 中文传媒
+HOST-SUFFIX, cnledw.com, 中文传媒
 HOST-SUFFIX, cnmo.com, 中文传媒
 HOST-SUFFIX, cnms.net.cn, 中文传媒
 HOST-SUFFIX, cnpharm.com, 中文传媒
@@ -146,6 +155,8 @@ HOST-SUFFIX, dianzhenkeji.com, 中文传媒
 HOST-SUFFIX, dili360.com, 中文传媒
 HOST-SUFFIX, dingxinwen.cn, 中文传媒
 HOST-SUFFIX, donews.com, 中文传媒
+HOST-SUFFIX, dramx.com, 中文传媒
+HOST-SUFFIX, dtcj.com, 中文传媒
 HOST-SUFFIX, dutenews.com, 中文传媒
 HOST-SUFFIX, dzh.com.cn, 中文传媒
 HOST-SUFFIX, dzng.com, 中文传媒
@@ -244,6 +255,7 @@ HOST-SUFFIX, ithome.com, 中文传媒
 HOST-SUFFIX, jcrb.com, 中文传媒
 HOST-SUFFIX, jfdaily.com, 中文传媒
 HOST-SUFFIX, jfdaily.com.cn, 中文传媒
+HOST-SUFFIX, jhnews.com.cn, 中文传媒
 HOST-SUFFIX, jianyuweb.com, 中文传媒
 HOST-SUFFIX, jiemian.com, 中文传媒
 HOST-SUFFIX, jiemian.com.cn, 中文传媒
@@ -251,6 +263,7 @@ HOST-SUFFIX, jin10.com, 中文传媒
 HOST-SUFFIX, jinantimes.com.cn, 中文传媒
 HOST-SUFFIX, jingjiribao.cn, 中文传媒
 HOST-SUFFIX, jingpt.com, 中文传媒
+HOST-SUFFIX, jinhua.com.cn, 中文传媒
 HOST-SUFFIX, jiqizhixin.com, 中文传媒
 HOST-SUFFIX, jjrbs.cn, 中文传媒
 HOST-SUFFIX, jrj.com.cn, 中文传媒
@@ -284,8 +297,10 @@ HOST-SUFFIX, liangtv.cn, 中文传媒
 HOST-SUFFIX, lifeweek.com.cn, 中文传媒
 HOST-SUFFIX, livechina.cn, 中文传媒
 HOST-SUFFIX, livechina.com, 中文传媒
+HOST-SUFFIX, lmtw.com, 中文传媒
 HOST-SUFFIX, m.aty.sohu.com, 中文传媒
 HOST-SUFFIX, mcndata.cn, 中文传媒
+HOST-SUFFIX, mengya.com, 中文传媒
 HOST-SUFFIX, miercn.com, 中文传媒
 HOST-SUFFIX, minapp.com, 中文传媒
 HOST-SUFFIX, mnw.cn, 中文传媒
@@ -300,7 +315,10 @@ HOST-SUFFIX, news.cn, 中文传媒
 HOST-SUFFIX, newscdn.cn, 中文传媒
 HOST-SUFFIX, newsimg.cn, 中文传媒
 HOST-SUFFIX, newssc.org, 中文传媒
+HOST-SUFFIX, nfncb.cn, 中文传媒
+HOST-SUFFIX, nfnews.com, 中文传媒
 HOST-SUFFIX, nfpeople.com, 中文传媒
+HOST-SUFFIX, nfzmy.com, 中文传媒
 HOST-SUFFIX, oeeee.com, 中文传媒
 HOST-SUFFIX, ofweek.com, 中文传媒
 HOST-SUFFIX, olympicchannelchina.cn, 中文传媒
@@ -339,6 +357,7 @@ HOST-SUFFIX, qzwb.com, 中文传媒
 HOST-SUFFIX, radio.cn, 中文传媒
 HOST-SUFFIX, rednet.cn, 中文传媒
 HOST-SUFFIX, reke.at.sohu.com, 中文传媒
+HOST-SUFFIX, rmlt.com.cn, 中文传媒
 HOST-SUFFIX, ruanmei.com, 中文传媒
 HOST-SUFFIX, saayaa.com, 中文传媒
 HOST-SUFFIX, scdaily.cn, 中文传媒
@@ -373,6 +392,7 @@ HOST-SUFFIX, statickksmg.com, 中文传媒
 HOST-SUFFIX, stcn.com, 中文传媒
 HOST-SUFFIX, stdaily.com, 中文传媒
 HOST-SUFFIX, stockstar.com, 中文传媒
+HOST-SUFFIX, sumg.com.cn, 中文传媒
 HOST-SUFFIX, sxtvs.com, 中文传媒
 HOST-SUFFIX, szhk.com, 中文传媒
 HOST-SUFFIX, sznews.com, 中文传媒
@@ -399,6 +419,7 @@ HOST-SUFFIX, toodaylab.com, 中文传媒
 HOST-SUFFIX, topnews.cn, 中文传媒
 HOST-SUFFIX, track.sohu.com, 中文传媒
 HOST-SUFFIX, traveldaily.cn, 中文传媒
+HOST-SUFFIX, trendforce.cn, 中文传媒
 HOST-SUFFIX, tvcc.cn, 中文传媒
 HOST-SUFFIX, tvcc.com.cn, 中文传媒
 HOST-SUFFIX, upsort.com, 中文传媒
@@ -408,7 +429,9 @@ HOST-SUFFIX, voc.com.cn, 中文传媒
 HOST-SUFFIX, wallstcn.com, 中文传媒
 HOST-SUFFIX, wallstreetcn.com, 中文传媒
 HOST-SUFFIX, weiphone.net, 中文传媒
+HOST-SUFFIX, weiyangx.com, 中文传媒
 HOST-SUFFIX, wfdata.club, 中文传媒
+HOST-SUFFIX, whb.cn, 中文传媒
 HOST-SUFFIX, win7china.com, 中文传媒
 HOST-SUFFIX, win8china.com, 中文传媒
 HOST-SUFFIX, workercn.cn, 中文传媒
@@ -434,6 +457,7 @@ HOST-SUFFIX, xxcb.cn, 中文传媒
 HOST-SUFFIX, yangshipin.cn, 中文传媒
 HOST-SUFFIX, yangtse.com, 中文传媒
 HOST-SUFFIX, ycwb.com, 中文传媒
+HOST-SUFFIX, yemacaijing.com, 中文传媒
 HOST-SUFFIX, yesky.com, 中文传媒
 HOST-SUFFIX, yeyou.com, 中文传媒
 HOST-SUFFIX, yeyoucdn.com, 中文传媒

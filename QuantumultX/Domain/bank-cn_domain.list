@@ -6,6 +6,8 @@ HOST-SUFFIX, 95516.net, 银行
 HOST-SUFFIX, 95588.com, 银行
 HOST-SUFFIX, 95588.com.cn, 银行
 HOST-SUFFIX, abchina.com, 银行
+HOST-SUFFIX, abchina.com.cn, 银行
+HOST-SUFFIX, aibank.com, 银行
 HOST-SUFFIX, bank-of-china.com, 银行
 HOST-SUFFIX, bankcomm.cn, 银行
 HOST-SUFFIX, bankcomm.com, 银行
@@ -63,6 +65,7 @@ HOST-SUFFIX, cignacmbamc.com, 银行
 HOST-SUFFIX, citibank.com.cn, 银行
 HOST-SUFFIX, citic, 银行
 HOST-SUFFIX, citic-prudential.com.cn, 银行
+HOST-SUFFIX, citicaibank.cn, 银行
 HOST-SUFFIX, citicbank.com, 银行
 HOST-SUFFIX, citiccapital.com, 银行
 HOST-SUFFIX, citiciam.com, 银行
@@ -84,6 +87,7 @@ HOST-SUFFIX, cmf.biz, 银行
 HOST-SUFFIX, cmf.ltd, 银行
 HOST-SUFFIX, cmfchina.com, 银行
 HOST-SUFFIX, cmfunds.cn, 银行
+HOST-SUFFIX, crbank.com.cn, 银行
 HOST-SUFFIX, csc108.com, 银行
 HOST-SUFFIX, csxbank.com, 银行
 HOST-SUFFIX, cup.com.cn, 银行
@@ -91,6 +95,7 @@ HOST-SUFFIX, cup62.cn, 银行
 HOST-SUFFIX, dccnet.com.cn, 银行
 HOST-SUFFIX, ecitic.com, 银行
 HOST-SUFFIX, fbank.com, 银行
+HOST-SUFFIX, hsbank.com.cn, 银行
 HOST-SUFFIX, hsbc.com.cn, 银行
 HOST-SUFFIX, hsbcinsurance.com.cn, 银行
 HOST-SUFFIX, hsbcqh.com.cn, 银行
@@ -107,10 +112,12 @@ HOST-SUFFIX, icbcstandardbank.com, 银行
 HOST-SUFFIX, icbcstandardresources.com, 银行
 HOST-SUFFIX, icbcstandardsecurities.com, 银行
 HOST-SUFFIX, joying.com, 银行
+HOST-SUFFIX, jsbchina.cn, 银行
 HOST-SUFFIX, kcbebank.com, 银行
 HOST-SUFFIX, kshbank.cn, 银行
 HOST-SUFFIX, ms-bank.cn, 银行
 HOST-SUFFIX, mybank.cn, 银行
+HOST-SUFFIX, nbcb.com.cn, 银行
 HOST-SUFFIX, newupbank.com, 银行
 HOST-SUFFIX, njcb.com.cn, 银行
 HOST-SUFFIX, onebank.com.cn, 银行
@@ -118,6 +125,7 @@ HOST-SUFFIX, psbc.com, 银行
 HOST-SUFFIX, shrbank.com, 银行
 HOST-SUFFIX, spdb.com.cn, 银行
 HOST-SUFFIX, suningbank.com, 银行
+HOST-SUFFIX, suzhoubank.com, 银行
 HOST-SUFFIX, tctpwebankcdn.net, 银行
 HOST-SUFFIX, test-cignacmb.com, 银行
 HOST-SUFFIX, unionpay.com, 银行

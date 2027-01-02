@@ -378,6 +378,7 @@ HOST-SUFFIX, qeodns.net, 腾讯
 HOST-SUFFIX, qidian.com, 腾讯
 HOST-SUFFIX, qlivecdn.com, 腾讯
 HOST-SUFFIX, qlogo.cn, 腾讯
+HOST-SUFFIX, qmail.com, 腾讯
 HOST-SUFFIX, qpic.cn, 腾讯
 HOST-SUFFIX, qq.cn.com, 腾讯
 HOST-SUFFIX, qq.com, 腾讯
@@ -404,6 +405,7 @@ HOST-SUFFIX, roblox.cn, 腾讯
 HOST-SUFFIX, robloxdev.cn, 腾讯
 HOST-SUFFIX, rongshuxia.com, 腾讯
 HOST-SUFFIX, rtx.com.cn, 腾讯
+HOST-SUFFIX, rtxapp.com, 腾讯
 HOST-SUFFIX, rumt-sg.com, 腾讯
 HOST-SUFFIX, rumt-us.com, 腾讯
 HOST-SUFFIX, rumt-zh.com, 腾讯
@@ -571,11 +573,14 @@ HOST-SUFFIX, tencentgames.com, 腾讯
 HOST-SUFFIX, tencentid.com, 腾讯
 HOST-SUFFIX, tencentidentity.com, 腾讯
 HOST-SUFFIX, tencentmaas.com, 腾讯
+HOST-SUFFIX, tencentmeeting.cn, 腾讯
+HOST-SUFFIX, tencentmeeting.com, 腾讯
 HOST-SUFFIX, tencentmiying.com, 腾讯
 HOST-SUFFIX, tencentmusic.com, 腾讯
 HOST-SUFFIX, tencentproxy.com, 腾讯
 HOST-SUFFIX, tencentrio.com, 腾讯
 HOST-SUFFIX, tencentstart.com, 腾讯
+HOST-SUFFIX, tencentsuite.com, 腾讯
 HOST-SUFFIX, tencenttid.com, 腾讯
 HOST-SUFFIX, tencentwemeet.club, 腾讯
 HOST-SUFFIX, tencentwepark.com, 腾讯
@@ -660,6 +665,7 @@ HOST-SUFFIX, wxcloudrun.com, 腾讯
 HOST-SUFFIX, wxgateway.com, 腾讯
 HOST-SUFFIX, wxlivecdn.com, 腾讯
 HOST-SUFFIX, wxmpurl.cn, 腾讯
+HOST-SUFFIX, wxworklive.com, 腾讯
 HOST-SUFFIX, xiangrikuijianzhan.com, 腾讯
 HOST-SUFFIX, xiangrikuisite.com, 腾讯
 HOST-SUFFIX, ximalaya.com, 腾讯
